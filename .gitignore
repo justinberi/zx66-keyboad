@@ -1,0 +1,13 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+\#auto_saved_files#
+_autosave-*
+*.bak
+# generated outputs
+*.drc.json
+*.erc.json
+__pycache__/
+.DS_Store

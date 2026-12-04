@@ -1,0 +1,5 @@
+{
+  "description": "zx66 core bar: nRF52840 (E73) + USB-C main and link ports with eFuses, Li-ion charger, LDO, switched LED supply. 22 x 92 mm, all parts on the back, SWD pads on the top, antenna on the top edge (the bar top must be the board edge). Interface vias on the bottom edge: ROW0-4, COL0-7, RGB_OUT, VCC_RGB, VCC33, P0.04, P0.08 (see Hardware/kicad/README.md).",
+  "keywords": "zx66 keyboard nrf52840 e73 usb-c core bar",
+  "fields": {}
+}

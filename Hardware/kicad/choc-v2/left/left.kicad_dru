@@ -1,0 +1,9 @@
+(version 1)
+# zx66 Choc v2 boards: 6 mil (0.15 mm) clearance, 0.3 mm copper to board edge / cut-outs (project settings).
+
+# Right half: the FPC connector J1 sits between the MO(2) stabilizer cut-out and the PgUp switch (SW32/LED32).
+# The window is 11.2 mm for a 13.4 mm courtyard; measured body-to-body gaps are 0.52 mm (socket), 0.34 mm
+# (centre-post hole) and 0.9 mm (LED pads), so only the 0.25 mm courtyard margins overlap. Accepted explicitly.
+(rule "j1_vs_pgup_courtyard"
+  (condition "A.Reference == 'J1' && (B.Reference == 'SW32' || B.Reference == 'LED32')")
+  (constraint courtyard_clearance (min -1.0)))

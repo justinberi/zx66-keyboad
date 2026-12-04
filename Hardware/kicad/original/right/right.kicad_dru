@@ -1,0 +1,5 @@
+(version 1)
+# Original EasyEDA rules: 4 mil (0.1 mm) track-to-track, 6 mil (0.15 mm) for every other copper pair.
+(rule "6mil_except_track_to_track"
+  (condition "!(A.Type == 'Track' && B.Type == 'Track')")
+  (constraint clearance (min 0.15)))

@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "zx66")(type "KiCad")(uri "${KIPRJMOD}/../lib/zx66.kicad_sym")(options "")(descr "zx66 key-board symbols"))
+  (lib (name "zx66core")(type "KiCad")(uri "${KIPRJMOD}/../lib/zx66core.kicad_sym")(options "")(descr "zx66 core-bar symbols"))
+)

@@ -1,0 +1,4 @@
+(version 1)
+# USB-C receptacle pads 1/12 keep 0.25 mm from the NPTH locating posts (PCBWay: >= 0.2 mm).
+(rule "hole_clearance_default"
+  (constraint hole_clearance (min 0.2)))
